@@ -1,0 +1,6 @@
+{
+  "name": "Review Analyzer",
+  "description": "Analyze Amazon or Flipkart product links to instantly determine if they are good, average, or poor, backed by structured AI review synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
